@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "776245196436",
+    "project_id": "newapp-fa5de",
+    "storage_bucket": "newapp-fa5de.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:776245196436:android:096748622f4f7ab48c2681",
+        "android_client_info": {
+          "package_name": "com.example.newapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCeZzRzDPg5noul8NSxjDDRxLQzHZdMFs4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

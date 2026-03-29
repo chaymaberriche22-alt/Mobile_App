@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary">#FF6E9C</color>
+    <color name="primary_dark">#E55284</color>
+    <color name="primary_light">#FFC0D5</color>
+    
+    <!-- Secondary Colors -->
+    <color name="secondary">#7B6CFF</color>
+    <color name="secondary_dark">#5A48D7</color>
+    <color name="secondary_light">#C4BCFF</color>
+    
+    <!-- Background Colors -->
+    <color name="background">#F7F4FF</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F0EBFF</color>
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#1E1535</color>
+    <color name="text_secondary">#75688B</color>
+    <color name="text_hint">#B6AACE</color>
+    
+    <!-- Status Colors -->
+    <color name="success">#10B981</color>
+    <color name="warning">#F59E0B</color>
+    <color name="error">#EF4444</color>
+    
+    <!-- Legacy Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+        <!-- Backgrounds -->
+        <color name="background_gradient">#F5F7FA</color>
+        <color name="surface_elevated">#FFFFFF</color>
+
+        <!-- Primary Colors -->
+        <color name="primary_gradient">#7C3AED</color>
+
+        <!-- Text Colors -->
+
+
+        <!-- Icon Backgrounds -->
+        <color name="icon_bg_like">#FEE2E2</color>
+        <color name="icon_color_like">#EF4444</color>
+        <color name="icon_bg_comment">#DBEAFE</color>
+        <color name="icon_color_comment">#3B82F6</color>
+        <color name="icon_bg_follow">#E9D5FF</color>
+        <color name="icon_color_follow">#A855F7</color>
+
+        <!-- Other -->
+        <color name="ripple_color">#1A8B5CF6</color>
+        <color name="avatar_stroke">#E2E8F0</color>
+        <color name="empty_state_bg">#F1F5F9</color>
+        <color name="chip_background">#F1F5F9</color>
+        <color name="chip_icon_tint">#64748B</color>
+
+</resources>

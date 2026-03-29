@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">NewApp</string>
+    <string name="onboarding_title">We take care of your regular medication</string>
+    <string name="onboarding_subtitle">Keep yourself and loved ones safe and never forget to take your meds, supplements and vitamins.</string>
+    <string name="get_started">Get Started</string>
+    <string name="create_new_schedule">Create New Schedule</string>
+    <string name="start">Start</string>
+    <string name="today_schedule">Today Schedule</string>
+    <string name="desc_pager_indicator">desc_pager_indicator</string>
+    <string name="desc_circle_bg">desc_circle_bg</string>
+    <string name="desc_watch">desc_watch</string>
+    <string name="desc_pill_blue">desc_pill_blue</string>
+    <string name="desc_pill_pink">desc_pill_pink</string>
+    <string name="add_medicine">Add Medicine</string>
+    <string name="save">Save</string>
+    <string name="medicine_name">Medicine Name</string>
+    <string name="dosage_e_g_500mg">Dosage (e.g., 500mg)</string>
+    <string name="frequency">Frequency</string>
+    <string name="once">Once</string>
+    <string name="twice">Twice</string>
+    <string name="thrice">Thrice</string>
+    <string name="reminder_times">Reminder Times</string>
+    <string name="morning">Morning</string>
+    <string name="_08_00">08:00</string>
+    <string name="notes_optional">Notes (Optional)</string>
+    <string name="Add_medicine">Add Medicine</string>
+</resources>
